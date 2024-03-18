@@ -7,4 +7,7 @@
 
 # 아두이노 IDE 설치
 https://www.arduino.cc/en/software
+
+![](C:\Users\ghwe5\Desktop\KakaoTalk_20240318_161438056.jpg)
+
 사용자의 컴퓨터 옵션에 따라 선택하여 설치한다.
