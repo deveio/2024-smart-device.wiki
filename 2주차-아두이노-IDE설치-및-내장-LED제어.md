@@ -15,6 +15,9 @@ https://www.arduino.cc/en/software
 # ESP32 연결
 ESP32를 연결 하려면 보드관리자에서 ESP32를 설치해야한다.
 
-![]("C:\Users\ghwe5\Pictures\Screenshots\스크린샷(3).png")
+![](C:\Users\ghwe5\Pictures\Screenshots\스크린샷(3).png)
+
+
+
 
 
