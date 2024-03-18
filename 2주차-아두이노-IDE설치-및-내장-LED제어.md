@@ -1,9 +1,9 @@
 # 목차
 * 아두이노 IDE 설치
 * ESP32 연결
-* 내장 LED 점멸
 * 코드
-* 후기
+* LED 점멸영상
+* 에러
 
 # 아두이노 IDE 설치
 https://www.arduino.cc/en/software
@@ -32,16 +32,33 @@ DOIT ESP 32 DEVKIT V1을 검색한다.
 
 ![스크린샷(7)](https://github.com/deveio/smart-device/assets/127230290/2c1c1b10-f742-4edc-8953-3383317d23a6)
 
-6. 장치관리자에 들어가서 cp210x 드라이버를 업데이트 및 내 컴퓨터에서 드라이버 찾아보기를 선택 한다.
+6. 장치관리자에 들어가서 cp210x 드라이버를 업데이트 및 내 컴퓨터에서 드라이버 찾아보기를 선택한다.
 
 ![스크린샷(8)](https://github.com/deveio/smart-device/assets/127230290/1800f342-6117-4d7f-827f-6f2fcf324e0e)
 
 ![스크린샷(9)](https://github.com/deveio/smart-device/assets/127230290/910bfc72-f97a-4a70-8cde-12a4091a936c)
 
+<img width="584" alt="스크린샷(5)" src="https://github.com/deveio/smart-device/assets/127230290/4aad27fa-f190-4b73-80fd-a5d73928fb3f">
+
+7. 컴퓨터와 ESP32연결 및 COM3 포트로 연결한다.
+
+<img width="523" alt="스크린샷(6)" src="https://github.com/deveio/smart-device/assets/127230290/baa88c3b-fb29-405c-92a1-629309f14853">
 
 
+ESP32 Dev Module을 선택한다.
 
+# 내장 LED 점멸하기
 
+* 코드
+
+<img width="504" alt="스크린샷(4)" src="https://github.com/deveio/smart-device/assets/127230290/44850bda-5e0c-4c81-a5cd-3b9cbe24b3ee">
+
+* LED점멸 영상
+
+https://github.com/deveio/smart-device/assets/127230290/fe1d40e0-4830-4d22-8763-acbba52eb435
+
+# 에러
+Silicon Laboratories Inc. - Ports - 11.2.0.167 드라이버를 따로 설치를 안 하여 코드 컴파일 과정에서 계속 에러가 발생하였고 이 드라이버를 설치함과 동시에 ESP32와 맞는 포트도 찾게 되어 에러를 해결할 수 있었다.
 
 
 
