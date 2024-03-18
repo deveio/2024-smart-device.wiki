@@ -13,9 +13,11 @@ https://www.arduino.cc/en/software
 사용자의 컴퓨터 옵션에 따라 선택하여 설치한다.
 
 # ESP32 연결
-ESP32를 연결 하려면 보드관리자에서 ESP32를 설치해야한다.
+1. 파일-> 환경설정
+2. 추가적인 보드 관리자 URL에 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json을 입력한다.
 
-![](C:\Users\ghwe5\Pictures\Screenshots\스크린샷(3).png)
+![](D:\스크린샷(4).png)
+
 
 
 
