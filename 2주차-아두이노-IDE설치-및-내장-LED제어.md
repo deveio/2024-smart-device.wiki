@@ -47,13 +47,11 @@ DOIT ESP 32 DEVKIT V1을 검색한다.
 
 ESP32 Dev Module을 선택한다.
 
-# 내장 LED 점멸하기
-
-* 코드
+# 코드
 
 <img width="504" alt="스크린샷(4)" src="https://github.com/deveio/smart-device/assets/127230290/44850bda-5e0c-4c81-a5cd-3b9cbe24b3ee">
 
-* LED점멸 영상
+# LED점멸 영상
 
 https://github.com/deveio/smart-device/assets/127230290/fe1d40e0-4830-4d22-8763-acbba52eb435
 
