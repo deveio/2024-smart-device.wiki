@@ -2,7 +2,6 @@
 * ESP32 핀맵 설명
 * ESP32의 ADC 및 DAC
 * ESP32의 PWM
-* DAC와 PWM의 차이점
 * 외부 LED 점멸 코드
 * 점멸 영상
 * 후기
@@ -35,6 +34,123 @@ GND 핀은 회로의 다른 부분과 공통 전압을 유지하는 데 사용�
 * ESP32의 DAC를 사용하여 디지털로 생성된 음악 또는 음성 데이터를 아날로그로 변환하여 스피커에 출력할 수 있다.
 
 # ESP32의 PWM
+ESP32의 PWM(Pulse Width Modulation)은 디지털 출력을 생성하는 기능이며 이는 주기적으로 반복되는 펄스를 생성하여 디지털 신호를 아날로그와 유사한 형태로 표현한다.
+
+# ESP32의 LED 점멸 코드(디지털 출력)
+
+const int ledPin = 4; 
+
+void setup() {
+ 
+pinMode(ledPin, OUTPUT); 
+}
+
+void loop() { 
+digitalWrite(ledPin, HIGH);  
+delay(1000);                      
+digitalWrite(ledPin, LOW);   
+delay(1000);                      
+}
+
+# 점멸 영상
+
+https://github.com/deveio/2024-smart-device/assets/127230290/15484566-afc2-4552-ad79-50682837a4ad
+
+#  ESP32의 LED 점멸 코드(아날로그 출력)
+
+const int ledPin = 4;
+ 
+void setup() {
+ 
+pinMode(ledPin, OUTPUT); 
+}
+
+void loop() { 
+
+for (int i = 0; i <= 255; i++) {
+
+analogWrite(ledPin, i);
+delay(5);
+}
+
+for (int i = 255; i >= 0; i--) {
+
+analogWrite(ledPin, i);
+delay(5);
+}
+
+}
+
+# 점멸 영상
+
+https://github.com/deveio/2024-smart-device/assets/127230290/3ec3b841-581f-42c2-a7f8-2128cf7c30bd
+
+# 버튼을 활용한 LED 점멸 코드(디지털 입력)
+
+const int buttonPin = 33; // 버튼 핀 번호
+
+const int ledPin = 4;  // LED 핀 번호
+
+int buttonState = 0;   // 버튼 상태를 읽기 위한 번호
+
+void setup(){  // LED핀을 출력으로 초기화
+
+pinMode(ledPin, OUTPUT);  // 푸시버튼 핀을 입력으로 초기화
+
+pinMode(buttonPin, INPUT); 
+}
+
+void loop(){
+
+buttonState = digitalRead(buttonPin); 
+
+if (buttonState == LOW){
+
+digitalWrite(ledPin, HIGH); 
+
+} else{
+
+digitalWrite(ledPin,LOW);
+ 
+}
+
+}
+
+# 점멸 영상
+
+https://github.com/deveio/2024-smart-device/assets/127230290/5cfdb278-eece-4fc5-b581-aafc05ff52a3
+
+# 가변 저항을 이용한 LED점멸 코드
+
+const int potPin = 34;
+
+const int ledPin = 4;
+
+int potValue = 0; 
+
+void setup(){
+
+pinMode(potPin, INPUT);
+
+pinMode(ledPin, OUTPUT);
+}
+
+void loop() {
+
+potValue = analogRead(potPin); 
+
+analogWrite(ledPin, map(potValue, 0, 4095, 0, 255));
+
+delay(500);
+
+}
+
+# 점멸 영상
+
+https://github.com/deveio/2024-smart-device/assets/127230290/f7e8972d-592f-4ccd-bdd8-3f77907ee560
+
+# 후기
+* ESP32를 통해 다양한 실습을 하면서 아두이노를 더 깊이 있게 알 수 있었고 ESP32를 활용하여 많은 제품을 만들 수 있겠다는 생각을 가지게 되었다.   
 
 
 
