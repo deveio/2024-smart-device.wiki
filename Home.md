@@ -10,7 +10,7 @@
 
 # 기말
 
-* [8주차 스마트디바이스](https://github.com/deveio/2024-smart-device/wiki/8%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
+* [8주차 스마트 디바이스](https://github.com/deveio/2024-smart-device/wiki/8%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
 * [9주차 스마트 디바이스](https://github.com/deveio/2024-smart-device/wiki/9%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4)
 * [10주차 스마트 디바이스](https://github.com/deveio/2024-smart-device/wiki/10%EC%A3%BC%EC%B0%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4-%EC%8B%A4%EC%8A%B5)
 * [11주차 스마트 디바이스](https://github.com/deveio/2024-smart-device/wiki/11%EC%A3%BC%EC%B0%A8-Fire-base)
