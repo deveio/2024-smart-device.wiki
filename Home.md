@@ -1,1 +1,3 @@
-Welcome to the smart-device wiki!
+중간
+
+기말
